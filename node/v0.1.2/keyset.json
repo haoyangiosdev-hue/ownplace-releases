@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "issued_at": "2026-11-26T11:21:35Z",
+  "expires_at": "2028-11-26T11:21:35Z",
+  "keys": [
+    {"id": "release-signing-2026", "pub": "a591045b2737df5cf781f8f3962757434f83ab921ff3f1a8982c1869d81b9f7f", "status": "active", "note": "release signing key"}
+  ]
+}
